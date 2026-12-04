@@ -14,7 +14,7 @@ body {
 .main {
   background-image:
   linear-gradient(to right, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.2)),
-  url("mainphoto.png");
+  url("assets/images/mainphoto.png");
   background-size: cover;
   background-position: center;
   display: flex;
@@ -200,7 +200,7 @@ margin: 90px 20px 5px 100px;
 }
 .para{
   background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.9)),
-  url("purpose\ image.png");
+  url("assets/images/purpose image.png");
   width: 1325px;
   height: 500px;
   background-size: cover;
