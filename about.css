@@ -98,7 +98,7 @@ border-radius: 10px;
 .summary{
    background:
   linear-gradient(to right, rgb(0, 0, 0, 0.7) 10%, rgb(0, 0, 0, 0.1)),
-  url("aboutpuerto.png");
+  url("assets/images/aboutpuerto.png");
   background-size: cover;
   background-position: center;
   min-height: 500px;
@@ -198,19 +198,19 @@ margin: 90px 20px 5px 83px;
 
 .d1 {
   grid-column: span 3;
-  background-image: linear-gradient(to left, rgba(0,0,0,0) 40%, rgba(0,0,0,0.4)), url("about1.png");
+  background-image: linear-gradient(to left, rgba(0,0,0,0) 40%, rgba(0,0,0,0.4)), url("assets/images/about1.png");
 }
 .d2 {
   grid-column: span 2;
-  background-image: linear-gradient(to left, rgba(0,0,0,0) 40%, rgba(0,0,0,0.4)), url("about2.png");
+  background-image: linear-gradient(to left, rgba(0,0,0,0) 40%, rgba(0,0,0,0.4)), url("assets/images/about2.png");
 }
 .d3 {
   grid-column: span 2;
-  background-image: linear-gradient(to left, rgba(0,0,0,0) 40%, rgba(0,0,0,0.4)), url("about3.png");
+  background-image: linear-gradient(to left, rgba(0,0,0,0) 40%, rgba(0,0,0,0.4)), url("assets/images/about3.png");
 }
 .d4 {
   grid-column: span 3;
-  background-image: linear-gradient(to left, rgba(0,0,0,0) 40%, rgba(0,0,0,0.4)), url("about4.png");
+  background-image: linear-gradient(to left, rgba(0,0,0,0) 40%, rgba(0,0,0,0.4)), url("assets/images/about4.png");
 }
 
 
