@@ -59,6 +59,52 @@ body {
     background-repeat: no-repeat;
 }
 
+.navbar {
+    box-sizing: content-box;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 10px 20px;
+  height: 50px;
+  background-color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 20px rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+margin-top: 15px;
+margin-left: 20px;
+}
+
+.menu {
+margin-left: auto;
+  display: flex;
+  gap: 40px;
+  margin-right: 40px;
+  margin-top: 0px;
+}
+
+ul {
+    float: left;
+    display: flex;
+    justify-content: right;
+    align-items: right;
+}
+
+ul li{
+    list-style: none;
+    margin-left: 62px;
+    font-size: 14px;
+}
+
+ul li a{
+    text-decoration: none;
+    color: #3f3f3f;
+    font-family: Outfit;
+    font-weight: 400;
+}
 
 
 
@@ -75,7 +121,7 @@ body {
 }
 
 .heading h2 {
-    font-family: "NewTitle", sans-serif;
+    font-family: Outfit, sans-serif;
     color: rgba(255, 255, 255, 0.82);
 
     font-size: clamp(55px, 7vw, 90px);
@@ -87,7 +133,7 @@ body {
 }
 
 .heading h2 span {
-    color: rgba(201, 190, 160, 0.75);
+    color: #004B4B;
 }
 
 .heading p {
@@ -190,7 +236,7 @@ body {
 }
 
 .activity-info h3 {
-    font-family: "NewTitle", sans-serif;
+    font-family: Outfit, sans-serif;
 
     font-size: 34px;
     font-weight: 700;
@@ -250,7 +296,7 @@ body {
 }
 
 .activity-details h3 {
-    font-family: "NewTitle", sans-serif;
+    font-family: Outfit, sans-serif;
 
     font-size: 29px;
     font-weight: 700;
@@ -324,16 +370,15 @@ body {
 
 
 footer {
-    background-color: #05343d;
-    color: #C9BEA0;
-
-    text-align: center;
-    padding: 22px;
-
-    font-family: "Outfit", sans-serif;
-    font-size: 13px;
-    font-weight: 400;
-    letter-spacing: 1px;
+font-family: Outfit;
+font-weight: 400;
+background-color: #05343d;
+color: #318d92;
+text-align: center; 
+height: 30px;
+display: flex;
+justify-content: center;
+align-items: center;
 }
 
 
