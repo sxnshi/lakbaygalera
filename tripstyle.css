@@ -15,6 +15,11 @@ body {
     color: #263b35;
     background: #f8f8f4;
 }
+@font-face {
+  font-family: "Outfit";
+  src: url("assets/fonts/Outfit-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+}
 .icon {
 margin-top: 15px;
   margin-left: 20px;
