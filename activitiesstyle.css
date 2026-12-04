@@ -1,0 +1,437 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #ffffff;
+    font-family: "Outfit", sans-serif;
+    color: #05343d;
+}
+
+
+
+
+@font-face {
+    font-family: "NewTitle";
+    src: url("assets/fonts/NewTitle-Variable.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+
+
+
+.activities {
+    padding: 0 0 90px;
+    background-color: #ffffff;
+}
+
+
+
+
+.heading {
+    text-align: center;
+    min-height: 450px;
+    padding: 80px 8%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #05343d;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 35, 40, 0.35),
+            rgba(0, 35, 40, 0.45)
+        ),
+        url("https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=1600");
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.navbar {
+    box-sizing: content-box;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 10px 20px;
+  height: 50px;
+  background-color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 20px rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+margin-top: 15px;
+margin-left: 20px;
+}
+
+.menu {
+margin-left: auto;
+  display: flex;
+  gap: 40px;
+  margin-right: 40px;
+  margin-top: 0px;
+}
+
+ul {
+    float: left;
+    display: flex;
+    justify-content: right;
+    align-items: right;
+}
+
+ul li{
+    list-style: none;
+    margin-left: 62px;
+    font-size: 14px;
+}
+
+ul li a{
+    text-decoration: none;
+    color: #3f3f3f;
+    font-family: Outfit;
+    font-weight: 400;
+}
+
+
+
+.heading h3 {
+    font-family: "Outfit", sans-serif;
+    color: rgba(201, 190, 160, 0.75);
+
+    font-size: 23px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+
+    margin: 0 0 12px;
+}
+
+.heading h2 {
+    font-family: Outfit, sans-serif;
+    color: rgba(255, 255, 255, 0.82);
+
+    font-size: clamp(55px, 7vw, 90px);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 1px;
+
+    margin: 0;
+}
+
+.heading h2 span {
+    color: #004B4B;
+}
+
+.heading p {
+    max-width: 800px;
+    margin: 20px auto 0;
+
+    color: rgba(255, 255, 255, 0.82);
+
+    font-family: "Outfit", sans-serif;
+    font-size: 17px;
+    font-weight: 300;
+    line-height: 1.8;
+}
+
+.heading .click-note {
+    color: rgba(201, 190, 160, 0.85);
+    font-weight: 600;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+
+
+
+.activities-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+
+    max-width: 1350px;
+    margin: 70px auto 0;
+    padding: 0 6%;
+}
+
+
+
+
+.activity-card {
+    background-color: #ffffff;
+    border: 1px solid #eeeeea;
+    border-radius: 8px;
+    overflow: hidden;
+
+    box-shadow: 0 5px 18px rgba(5, 52, 61, 0.09);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
+    cursor: pointer;
+    align-self: start;
+}
+
+.activity-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow:
+        0 12px 25px rgba(5, 52, 61, 0.15);
+}
+
+
+
+
+.activity-card summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+.activity-card summary::-webkit-details-marker {
+    display: none;
+}
+
+.activity-card summary:focus-visible {
+    outline: 3px solid #086971;
+    outline-offset: -3px;
+}
+
+
+
+
+.activity-card img {
+    width: 100%;
+    height: 250px;
+
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.5s ease;
+}
+
+.activity-card:hover img {
+    transform: scale(1.03);
+}
+
+
+
+
+.activity-info {
+    padding: 24px;
+}
+
+.activity-info h3 {
+    font-family: Outfit, sans-serif;
+
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    color: #004B4B;
+
+    margin: 0 0 12px;
+}
+
+.activity-info p {
+    font-family: "Outfit", sans-serif;
+
+    font-size: 15px;
+    font-weight: 300;
+
+    color: #555555;
+
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+
+.learn-more {
+    display: inline-block;
+    margin-top: 18px;
+
+    color: #A99C7B;
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    transition: 0.3s;
+}
+
+.learn-more::after {
+    content: " +";
+}
+
+.activity-card[open] .learn-more {
+    color: #086971;
+}
+
+.activity-card[open] .learn-more::after {
+    content: " −";
+}
+
+
+
+.activity-details {
+    padding: 5px 24px 28px;
+
+    border-top: 1px solid #e9e5da;
+    background-color: #ffffff;
+}
+
+.activity-details h3 {
+    font-family: Outfit, sans-serif;
+
+    font-size: 29px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    color: #004B4B;
+
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.activity-details h4 {
+    font-family: "Outfit", sans-serif;
+
+    color: #A99C7B;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    margin-bottom: 8px;
+}
+
+.activity-details p,
+.activity-details li {
+    font-family: "Outfit", sans-serif;
+
+    color: #555555;
+
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.8;
+}
+
+.activity-details ul {
+    padding-left: 20px;
+}
+
+.activity-details li {
+    margin-bottom: 5px;
+}
+
+
+/* VIDEO LINKS */
+
+.activity-details a {
+    display: inline-block;
+
+    background-color: #004B4B;
+    color: #ffffff;
+
+    padding: 12px 17px;
+    border-radius: 3px;
+
+    text-decoration: none;
+
+    font-family: "Outfit", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+    margin-top: 12px;
+
+    transition: background-color 0.3s ease;
+}
+
+.activity-details a:hover {
+    background-color: #086971;
+}
+
+
+
+
+footer {
+font-family: Outfit;
+font-weight: 400;
+background-color: #05343d;
+color: #318d92;
+text-align: center; 
+height: 30px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+
+
+
+@media (max-width: 900px) {
+
+    .activities-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .heading {
+        min-height: 400px;
+        padding: 65px 6% 45px;
+    }
+
+}
+
+
+
+
+@media (max-width: 600px) {
+
+    .activities {
+        padding-bottom: 50px;
+    }
+
+    .heading {
+        min-height: 350px;
+        padding: 55px 20px;
+    }
+
+    .heading h2 {
+        font-size: 53px;
+    }
+
+    .heading p {
+        font-size: 14px;
+    }
+
+    .activities-container {
+        grid-template-columns: 1fr;
+        padding: 0 20px;
+        gap: 22px;
+        margin-top: 40px;
+    }
+
+    .activity-card img {
+        height: 230px;
+    }
+
+    .activity-info {
+        padding: 20px;
+    }
+
+}

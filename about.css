@@ -1,0 +1,228 @@
+body {
+  margin: 0;
+  background-color: #ffffff; margin: 0;
+}
+@font-face {
+  font-family: "NewTitle";
+  src: url("NewTitle-Variable.woff2") format("woff2");
+  font-weight: 700;
+}
+.about {
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 10px 20px;
+  height: 50px;
+  background-color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 20px rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+margin-top: 15px;
+  margin-left: 20px;
+}
+
+.menu {
+margin-left: auto;
+  display: flex;
+  gap: 40px;
+  margin-right: 40px;
+  margin-top: 0px;
+}
+
+ul {
+    float: left;
+    display: flex;
+    justify-content: right;
+    align-items: right;
+}
+
+ul li{
+    list-style: none;
+    margin-left: 62px;
+    font-size: 14px;
+}
+
+ul li a{
+    text-decoration: none;
+    color: #3f3f3f;
+    font-family: Outfit;
+    font-weight: Regular;
+}
+
+
+.fact-row {
+  display: flex;
+  border: 0px solid #e3e3e3;
+  background-color: white;
+margin: 30px 40px 10px 40px;
+padding: 10px;
+border-radius: 10px;
+}
+
+.fact {
+  flex: 1;
+  padding: 30px;
+  border-right: 1px solid #e3e3e3;
+}
+
+.fact:last-child {
+  border-right: none;
+}
+
+.fact span {
+  font-family: Outfit;
+  font-size: 14px;
+  font-weight: 700;
+  color: #beb196;
+}
+
+.about .fact h3 {
+ font-family: Outfit;
+  font-weight: 400;
+  text-align: left;
+  font-size: 30px;
+  margin: 10px 10px 10px 0px;
+  line-height: 1;
+}
+.summary{
+   background:
+  linear-gradient(to right, rgb(0, 0, 0, 0.7) 10%, rgb(0, 0, 0, 0.1)),
+  url("aboutpuerto.png");
+  background-size: cover;
+  background-position: center;
+  min-height: 500px;
+}
+.summary h2{
+font-family: "Outfit";
+font-weight: Regular;
+text-align: left;
+font-size: 70px;
+color: rgb(255, 255, 255);
+line-height: 0.77;
+letter-spacing: -1px;
+margin: 10px 50px 5px 80px;
+}
+
+.summary h3{
+font-family: "Outfit";
+font-weight: 400;
+text-align: left;
+font-size: 20px;
+color: #ffffff;
+line-height: 0.77;
+letter-spacing: -1px;
+margin: 90px 20px 5px 83px;
+}
+
+.summary p{
+  color: #e3e3e3;
+  font-family: Outfit;
+  font-weight: 100;
+  font-size: 20px;
+  text-align: left;
+  margin: 30px 60% 20px 85px;
+}
+
+
+.what {
+  background-color: #ffffff;
+  padding: 25px 20px;
+  margin-top: -30px;
+}
+
+.what h1{
+  font-family: Outfit;
+  font-weight: 700;
+  font-size: 60px;
+  margin: 20px 40px 10px 60px;
+  letter-spacing: -2px;
+  line-height: 0.8;
+  color: #05343d;
+}
+
+.what .PG{
+  font-family: Outfit;
+  font-weight: 300;
+  font-size: 60px;
+  margin: 20px 40px 0px 20px;
+  line-height: 0.4;
+  display: inline-block;
+  transform: skewX(+7deg);
+}
+
+.destinations {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  margin: 5px 60px 20px;
+}
+
+.destinations div {
+  height: 325px;
+  border-radius: 12px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 20px;
+  box-sizing: border-box;
+  color: white;
+}
+
+.destinations h3 {
+  font-family: Outfit;
+  font-weight: 700;
+  font-size: 24px;
+  margin: 0;
+}
+
+.destinations p {
+  font-family: Outfit;
+  font-weight: 300;
+  font-size: 14px;
+  margin: 5px 60% 0px 0px;
+}
+
+
+.d1 {
+  grid-column: span 3;
+  background-image: linear-gradient(to left, rgba(0,0,0,0) 40%, rgba(0,0,0,0.4)), url("about1.png");
+}
+.d2 {
+  grid-column: span 2;
+  background-image: linear-gradient(to left, rgba(0,0,0,0) 40%, rgba(0,0,0,0.4)), url("about2.png");
+}
+.d3 {
+  grid-column: span 2;
+  background-image: linear-gradient(to left, rgba(0,0,0,0) 40%, rgba(0,0,0,0.4)), url("about3.png");
+}
+.d4 {
+  grid-column: span 3;
+  background-image: linear-gradient(to left, rgba(0,0,0,0) 40%, rgba(0,0,0,0.4)), url("about4.png");
+}
+
+
+footer {
+font-family: Outfit;
+font-weight: regular;
+background-color: #05343d;
+color: #318d92;
+text-align: center; 
+height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+}

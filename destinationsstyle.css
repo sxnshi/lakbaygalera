@@ -1,0 +1,221 @@
+html{
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: #ffffff; margin: 0;
+}
+@font-face {
+  font-family: "NewTitle";
+  src: url("NewTitle-Variable.woff2") format("woff2");
+  font-weight: 700;
+}
+.about {
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 10px 20px;
+  height: 50px;
+  background-color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 20px rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+margin-top: 15px;
+  margin-left: 20px;
+}
+
+.menu {
+margin-left: auto;
+  display: flex;
+  gap: 40px;
+  margin-right: 40px;
+  margin-top: 0px;
+}
+
+ul {
+    float: left;
+    display: flex;
+    justify-content: right;
+    align-items: right;
+}
+
+ul li{
+    list-style: none;
+    margin-left: 62px;
+    font-size: 14px;
+}
+
+ul li a{
+    text-decoration: none;
+    color: #3f3f3f;
+    font-family: Outfit;
+    font-weight: Regular;
+}
+
+
+
+.header{
+min-height: 200px;
+  position: relative;
+  padding: 50px;
+  background-color: #ffffff;
+}
+
+.header h1.top{
+    font-family: Outfit;
+    font-weight: 400;
+    font-size: 100px;
+    margin: 30px 60px 0px;
+    letter-spacing: -2px;
+}
+.header h1.bottom{
+    font-family: Outfit;
+    font-weight: 800;
+    font-size: 100px;
+    margin: -30px 60px 10px;
+    letter-spacing: -2px;
+    color:#05343d;
+}
+.header h1.bottom span{
+    color: #beb196;
+    display: inline-block;
+    transform: skewX(+5deg);
+}
+.header p{
+    font-family: Outfit;
+    font-weight: 400;
+    font-size: 20px;
+    margin: -10px 70px 30px;
+    color: #8c8c8c;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin: 20px 60px 30px 120px;
+}
+
+.filters a {
+  font-family: Outfit;
+  font-size: 14px;
+  text-decoration: none;
+  color: #05343d;
+  padding: 10px 22px;
+  border: 1px solid #e3e3e3;
+  border-radius: 50px;
+}
+
+.filters a.active {
+  background-color: #05343d;
+  color: white;
+  border-color: #05343d;
+}
+
+
+
+.locations{
+  background:linear-gradient(to bottom, #074d5b, #05343d);
+  min-height: auto;
+  position: relative;
+  padding: 50px;
+}
+
+.Beach{
+  scroll-margin-top: 90px;
+  height: auto;
+  margin-bottom: 70px;
+}
+.Dive{
+  scroll-margin-top: 90px;
+  height: auto;
+  margin-bottom: 70px;
+}
+.Resorts{
+  scroll-margin-top: 90px;
+  height: auto;
+  margin-bottom: 70px;
+}
+.catHead h1{
+  font-family: Outfit;
+  color: white;
+  font-size: 50px;
+  margin: 0 0 0px 95px;
+}
+.catHead p{
+  font-family: Outfit;
+  color: rgb(203, 203, 203);
+  font-size: 20px;
+  margin: 0 0 40px 95px;
+  font-weight: 200;
+}
+.con{
+  display: flex;
+  flex-direction: row;
+  gap: 90px;
+  justify-content: center;
+  margin: 0 auto;
+}
+.con div{
+background-color: #ffffff;
+  width: 350px;
+  height: 460px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 20px rgba(0, 0, 0, 0.3);
+}
+.btn {
+  z-index: 10;
+  padding: 8px 15px;
+  background: linear-gradient(to right, #05343d, #074d5b);
+  color: white;
+  text-decoration: none;
+  font-family: Outfit;
+  font-weight: 800;
+  border-radius: 8px;
+  transition: 0.3s;
+  margin: 40px;
+}
+.con img {
+  display: block;
+  width: 100%;
+  height: 40%;
+  object-fit: cover;
+}
+.desc h1{
+  font-family: Outfit;
+  color: #151515;
+  font-weight: 700;
+  font-size: 25px;
+  margin: 25px 10px 10px 40px ;
+}
+.desc p{
+  font-family: Outfit;
+  color: rgb(152, 152, 152);
+  font-size: 20px;
+  margin: 40px;
+  margin-top: 10px;
+}
+
+footer {
+font-family: Outfit;
+font-weight: regular;
+background-color: #05343d;
+color: #318d92;
+text-align: center; 
+height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
